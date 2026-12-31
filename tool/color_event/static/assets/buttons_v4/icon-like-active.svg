@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112" width="112" height="112" role="img" aria-label="已点赞" data-asset="icon-like-active">
+  <title>已点赞</title>
+  <defs>
+    <linearGradient id="icon-like-active_bg" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#f7c4bd"/><stop offset="52%" stop-color="#df9b8e"/><stop offset="100%" stop-color="#c46e65"/></linearGradient>
+  </defs>
+  <path d="M 56.00 14.50 Q 74.29 9.84 83.93 26.07 Q 100.16 35.71 95.50 54.00 Q 100.16 72.29 83.93 81.93 Q 74.29 98.16 56.00 93.50 Q 37.71 98.16 28.07 81.93 Q 11.84 72.29 16.50 54.00 Q 11.84 35.71 28.07 26.07 Q 37.71 9.84 56.00 14.50 Z" transform="translate(0,7.5)" fill="#523e31" fill-opacity="0.16"/>
+  <path d="M 56.00 14.50 Q 74.29 9.84 83.93 26.07 Q 100.16 35.71 95.50 54.00 Q 100.16 72.29 83.93 81.93 Q 74.29 98.16 56.00 93.50 Q 37.71 98.16 28.07 81.93 Q 11.84 72.29 16.50 54.00 Q 11.84 35.71 28.07 26.07 Q 37.71 9.84 56.00 14.50 Z" fill="none" stroke="#fffdf9" stroke-width="11" stroke-linejoin="round" opacity="0.94"/>
+  <path d="M 56.00 14.50 Q 74.29 9.84 83.93 26.07 Q 100.16 35.71 95.50 54.00 Q 100.16 72.29 83.93 81.93 Q 74.29 98.16 56.00 93.50 Q 37.71 98.16 28.07 81.93 Q 11.84 72.29 16.50 54.00 Q 11.84 35.71 28.07 26.07 Q 37.71 9.84 56.00 14.50 Z" transform="translate(0,4.6)" fill="#7b6251" stroke="#523e31" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M 56.00 14.50 Q 74.29 9.84 83.93 26.07 Q 100.16 35.71 95.50 54.00 Q 100.16 72.29 83.93 81.93 Q 74.29 98.16 56.00 93.50 Q 37.71 98.16 28.07 81.93 Q 11.84 72.29 16.50 54.00 Q 11.84 35.71 28.07 26.07 Q 37.71 9.84 56.00 14.50 Z" fill="url(#icon-like-active_bg)" stroke="#523e31" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M 56.00 19.70 Q 71.23 17.24 80.25 29.75 Q 92.76 38.77 90.30 54.00 Q 92.76 69.23 80.25 78.25 Q 71.23 90.76 56.00 88.30 Q 40.77 90.76 31.75 78.25 Q 19.24 69.23 21.70 54.00 Q 19.24 38.77 31.75 29.75 Q 40.77 17.24 56.00 19.70 Z" fill="none" stroke="#fffdf9" stroke-width="3.2" opacity="0.62"/>
+  <path d="M 30 33 Q 45 20 67 24" fill="none" stroke="#fffdf9" stroke-width="5.2" stroke-linecap="round" opacity="0.80"/>
+  <circle cx="75" cy="28" r="3.1" fill="#fffdf9" opacity="0.88"/>
+  <g transform="translate(56.0,54.0)">
+    <path d="M 0 18.5 C -18 8.5 -24 -7.5 -13.5 -16.5 C -7.2 -21.8 -1.4 -17.5 0 -11.2 C 1.4 -17.5 7.2 -21.8 13.5 -16.5 C 24 -7.5 18 8.5 0 18.5 Z" fill="#e58c82" stroke="#523e31" stroke-width="3.8" stroke-linejoin="round"/>
+    <path d="M -9.8 -11.0 C -13.6 -9.0 -13.8 -3.6 -11.4 -1.0" fill="none" stroke="#fffdf9" stroke-width="3.6" stroke-linecap="round" opacity="0.92"/>
+    <circle cx="9.8" cy="-10.0" r="2.2" fill="#fffdf9" opacity="0.90"/>
+  </g>
+    <path d="M 89.0 16.5 Q 90.5 22.5 96.5 24.0 Q 90.5 25.5 89.0 31.5 Q 87.5 25.5 81.5 24.0 Q 87.5 22.5 89.0 16.5 Z" fill="#fff4df" stroke="#523e31" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M 22.0 76.8 Q 23.0 81.0 27.2 82.0 Q 23.0 83.0 22.0 87.2 Q 21.0 83.0 16.8 82.0 Q 21.0 81.0 22.0 76.8 Z" fill="#fffdf9" stroke="#523e31" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 108" width="216" height="108" role="img" aria-label="定位色块" data-asset="tool-locate">
+  <title>定位色块</title>
+  <defs>
+    <linearGradient id="tool-locate_bg" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#f0efd2"/><stop offset="52%" stop-color="#d8d6a7"/><stop offset="100%" stop-color="#b3b077"/></linearGradient>
+  </defs>
+  <g transform="translate(16,20)">
+    <circle cx="47.8" cy="9.8" r="11.5" fill="#e4e8cb" stroke="#523e31" stroke-width="3.2"/>
+    <circle cx="42.3" cy="7.0" r="3.2" fill="#fffdf9" opacity="0.88"/>
+    <circle cx="136.2" cy="9.8" r="10.5" fill="#e4e8cb" stroke="#523e31" stroke-width="3.2"/>
+    <circle cx="130.6" cy="7.0" r="2.8" fill="#fffdf9" opacity="0.88"/>
+    <path d="M 167.4 15.4 C 176.6 3.5, 187.7 2.8, 185.8 9.8" fill="none" stroke="#523e31" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M 14.7 17.5 C 51.5 5.6, 132.5 5.6, 169.3 17.5 C 187.7 25.9, 185.8 50.4, 158.2 60.9 C 125.1 71.4, 58.9 71.4, 25.8 60.9 C -1.8 50.4, -3.7 25.9, 14.7 17.5 Z" transform="translate(0,7.2)" fill="#523e31" fill-opacity="0.16"/>
+    <path d="M 14.7 17.5 C 51.5 5.6, 132.5 5.6, 169.3 17.5 C 187.7 25.9, 185.8 50.4, 158.2 60.9 C 125.1 71.4, 58.9 71.4, 25.8 60.9 C -1.8 50.4, -3.7 25.9, 14.7 17.5 Z" transform="translate(0,4.2)" fill="#93905c" stroke="#523e31" stroke-width="4.0" stroke-linejoin="round"/>
+    <path d="M 14.7 17.5 C 51.5 5.6, 132.5 5.6, 169.3 17.5 C 187.7 25.9, 185.8 50.4, 158.2 60.9 C 125.1 71.4, 58.9 71.4, 25.8 60.9 C -1.8 50.4, -3.7 25.9, 14.7 17.5 Z" fill="url(#tool-locate_bg)" stroke="#523e31" stroke-width="4.0" stroke-linejoin="round"/>
+    <path d="M 22.1 21.7 C 55.2 10.5, 128.8 10.5, 161.9 21.7" fill="none" stroke="#fffdf9" stroke-width="4.8" stroke-linecap="round" opacity="0.72"/>
+    <ellipse cx="27.6" cy="23.8" rx="4.6" ry="2.6" transform="rotate(-26 27.6 23.8)" fill="#fffdf9" opacity="0.90"/>
+
+  </g>
+  <g class="cloud-text">
+    <text x="108.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="32.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="60.2" fill="#523e31" fill-opacity="0.18">定位色块</text>
+    <text x="108.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="32.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="57.6" fill="#fffdf9" stroke="#fffdf9" stroke-width="9.6" style="paint-order:stroke fill">定位色块</text>
+    <text x="108.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="32.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="56.0" fill="#fffdf9" stroke="#fffdf9" stroke-width="9.6" style="paint-order:stroke fill">定位色块</text>
+    <text x="108.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="32.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="57.2" fill="#523e31" stroke="#523e31" stroke-width="2.0" style="paint-order:stroke fill">定位色块</text>
+    <text x="108.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="32.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="56.0" fill="#523e31" stroke="#523e31" stroke-width="1.0" style="paint-order:stroke fill">定位色块</text>
+  </g>
+</svg>

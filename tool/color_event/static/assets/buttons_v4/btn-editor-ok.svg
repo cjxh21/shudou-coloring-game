@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 318 100" width="318" height="100" role="img" aria-label="开始让薯豆画" data-asset="btn-editor-ok">
+  <title>开始让薯豆画</title>
+  <defs>
+    <linearGradient id="btn-editor-ok_bg" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#f7c4bd"/><stop offset="52%" stop-color="#df9b8e"/><stop offset="100%" stop-color="#c46e65"/></linearGradient>
+  </defs>
+  <g transform="translate(14,14)">
+    <path d="M 30.4 2.0 C 44.1 -5.6 73.9 -5.6 87.7 2.0 C 101.4 -3.4 131.2 -3.4 145.0 2.0 C 158.8 -5.6 188.6 -5.6 202.3 2.0 C 216.1 -3.4 245.9 -3.4 259.6 2.0 C 293.0 2.0 293.0 64.0 259.6 64.0 C 245.9 72.0 216.1 72.0 202.3 64.0 C 188.6 70.6 158.8 70.6 145.0 64.0 C 131.2 72.0 101.4 72.0 87.7 64.0 C 73.9 70.6 44.1 70.6 30.4 64.0 C -3.0 64.0 -3.0 2.0 30.4 2.0 Z" transform="translate(0,7.2)" fill="#523e31" fill-opacity="0.16"/>
+    <path d="M 30.4 2.0 C 44.1 -5.6 73.9 -5.6 87.7 2.0 C 101.4 -3.4 131.2 -3.4 145.0 2.0 C 158.8 -5.6 188.6 -5.6 202.3 2.0 C 216.1 -3.4 245.9 -3.4 259.6 2.0 C 293.0 2.0 293.0 64.0 259.6 64.0 C 245.9 72.0 216.1 72.0 202.3 64.0 C 188.6 70.6 158.8 70.6 145.0 64.0 C 131.2 72.0 101.4 72.0 87.7 64.0 C 73.9 70.6 44.1 70.6 30.4 64.0 C -3.0 64.0 -3.0 2.0 30.4 2.0 Z" fill="none" stroke="#fffdf9" stroke-width="10.5" stroke-linejoin="round" opacity="0.94"/>
+    <path d="M 30.4 2.0 C 44.1 -5.6 73.9 -5.6 87.7 2.0 C 101.4 -3.4 131.2 -3.4 145.0 2.0 C 158.8 -5.6 188.6 -5.6 202.3 2.0 C 216.1 -3.4 245.9 -3.4 259.6 2.0 C 293.0 2.0 293.0 64.0 259.6 64.0 C 245.9 72.0 216.1 72.0 202.3 64.0 C 188.6 70.6 158.8 70.6 145.0 64.0 C 131.2 72.0 101.4 72.0 87.7 64.0 C 73.9 70.6 44.1 70.6 30.4 64.0 C -3.0 64.0 -3.0 2.0 30.4 2.0 Z" transform="translate(0,4.2)" fill="#7c3f38" stroke="#523e31" stroke-width="4.0" stroke-linejoin="round"/>
+    <path d="M 30.4 2.0 C 44.1 -5.6 73.9 -5.6 87.7 2.0 C 101.4 -3.4 131.2 -3.4 145.0 2.0 C 158.8 -5.6 188.6 -5.6 202.3 2.0 C 216.1 -3.4 245.9 -3.4 259.6 2.0 C 293.0 2.0 293.0 64.0 259.6 64.0 C 245.9 72.0 216.1 72.0 202.3 64.0 C 188.6 70.6 158.8 70.6 145.0 64.0 C 131.2 72.0 101.4 72.0 87.7 64.0 C 73.9 70.6 44.1 70.6 30.4 64.0 C -3.0 64.0 -3.0 2.0 30.4 2.0 Z" fill="url(#btn-editor-ok_bg)" stroke="#523e31" stroke-width="4.0" stroke-linejoin="round"/>
+    <path d="M 27.7 13.2 Q 145.0 5.3 262.3 13.2" fill="none" stroke="#fffdf9" stroke-width="4.6" stroke-linecap="round" opacity="0.72"/>
+    <ellipse cx="23.8" cy="19.1" rx="4.5" ry="2.6" transform="rotate(-22 23.8 19.1)" fill="#fffdf9" opacity="0.90"/>
+    <path d="M 280.0 -3.0 Q 281.4 2.6 287.0 4.0 Q 281.4 5.4 280.0 11.0 Q 278.6 5.4 273.0 4.0 Q 278.6 2.6 280.0 -3.0 Z" fill="#fff4df" stroke="#523e31" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(44,46.0)">
+    <circle cx="0" cy="0" r="14" fill="#fffdf9" stroke="#523e31" stroke-width="3.0"/>
+    <path d="M -5 7 L 4 -7" stroke="#523e31" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M 3 -8 L 8 -3 L 5 0 L 0 -5 Z" fill="#e58c82" stroke="#523e31" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+  <g class="cloud-text">
+    <text x="173.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="30.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="50.2" fill="#523e31" fill-opacity="0.22">开始让薯豆画</text>
+    <text x="173.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="30.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="48.4" fill="#523e31" stroke="#523e31" stroke-width="9.0" style="paint-order:stroke fill">开始让薯豆画</text>
+    <text x="173.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="30.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="46.0" fill="#fffdf9" stroke="#523e31" stroke-width="5.4" style="paint-order:stroke fill">开始让薯豆画</text>
+  </g>
+</svg>

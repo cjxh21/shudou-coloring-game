@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 96" width="198" height="96" role="img" aria-label="撤销" data-asset="tool-undo">
+  <title>撤销</title>
+  <defs>
+    <linearGradient id="tool-undo_bg" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fffdf9"/><stop offset="52%" stop-color="#fef9f3"/><stop offset="100%" stop-color="#e2d3c0"/></linearGradient>
+  </defs>
+  <g transform="translate(14,14)">
+    <path d="M 28.5 2.0 C 42.1 -5.6 71.4 -5.6 85.0 2.0 C 98.6 -3.4 127.9 -3.4 141.5 2.0 C 173.0 2.0 173.0 60.0 141.5 60.0 C 127.9 68.0 98.6 68.0 85.0 60.0 C 71.4 66.6 42.1 66.6 28.5 60.0 C -3.0 60.0 -3.0 2.0 28.5 2.0 Z" transform="translate(0,7.2)" fill="#523e31" fill-opacity="0.16"/>
+    <path d="M 28.5 2.0 C 42.1 -5.6 71.4 -5.6 85.0 2.0 C 98.6 -3.4 127.9 -3.4 141.5 2.0 C 173.0 2.0 173.0 60.0 141.5 60.0 C 127.9 68.0 98.6 68.0 85.0 60.0 C 71.4 66.6 42.1 66.6 28.5 60.0 C -3.0 60.0 -3.0 2.0 28.5 2.0 Z" transform="translate(0,4.2)" fill="#9d8b7c" stroke="#523e31" stroke-width="4.0" stroke-linejoin="round"/>
+    <path d="M 28.5 2.0 C 42.1 -5.6 71.4 -5.6 85.0 2.0 C 98.6 -3.4 127.9 -3.4 141.5 2.0 C 173.0 2.0 173.0 60.0 141.5 60.0 C 127.9 68.0 98.6 68.0 85.0 60.0 C 71.4 66.6 42.1 66.6 28.5 60.0 C -3.0 60.0 -3.0 2.0 28.5 2.0 Z" fill="url(#tool-undo_bg)" stroke="#523e31" stroke-width="4.0" stroke-linejoin="round"/>
+    <path d="M 26.0 12.4 Q 85.0 5.0 144.0 12.4" fill="none" stroke="#fffdf9" stroke-width="4.6" stroke-linecap="round" opacity="0.72"/>
+    <ellipse cx="22.3" cy="18.0" rx="4.5" ry="2.6" transform="rotate(-22 22.3 18.0)" fill="#fffdf9" opacity="0.90"/>
+  </g>
+  <g transform="translate(44,44.0)">
+    <path d="M -8 -6 L -15 1 L -8 8" fill="none" stroke="#523e31" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M -13 1 L 2 1 C 10 1 12 10 4 12" fill="none" stroke="#523e31" stroke-width="4.2" stroke-linecap="round"/>
+  </g>
+  <g class="cloud-text">
+    <text x="113.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="31.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="48.2" fill="#523e31" fill-opacity="0.18">撤销</text>
+    <text x="113.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="31.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="45.6" fill="#fffdf9" stroke="#fffdf9" stroke-width="9.3" style="paint-order:stroke fill">撤销</text>
+    <text x="113.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="31.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="44.0" fill="#fffdf9" stroke="#fffdf9" stroke-width="9.3" style="paint-order:stroke fill">撤销</text>
+    <text x="113.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="31.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="45.2" fill="#523e31" stroke="#523e31" stroke-width="2.0" style="paint-order:stroke fill">撤销</text>
+    <text x="113.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="31.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="44.0" fill="#523e31" stroke="#523e31" stroke-width="1.0" style="paint-order:stroke fill">撤销</text>
+  </g>
+</svg>

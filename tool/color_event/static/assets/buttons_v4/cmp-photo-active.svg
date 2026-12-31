@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 178 86" width="178" height="86" role="img" aria-label="对照-原图（当前）" data-asset="cmp-photo-active">
+  <title>对照-原图（当前）</title>
+  <defs>
+    <linearGradient id="cmp-photo-active_bg" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#6d9196"/><stop offset="52%" stop-color="#537378"/><stop offset="100%" stop-color="#3e595e"/></linearGradient>
+  </defs>
+  <g transform="translate(14,14)">
+    <path d="M 23.9 2.0 C 36.2 -5.6 62.7 -5.6 75.0 2.0 C 87.3 -3.4 113.8 -3.4 126.1 2.0 C 153.0 2.0 153.0 50.0 126.1 50.0 C 113.8 58.0 87.3 58.0 75.0 50.0 C 62.7 56.6 36.2 56.6 23.9 50.0 C -3.0 50.0 -3.0 2.0 23.9 2.0 Z" transform="translate(0,7.2)" fill="#523e31" fill-opacity="0.16"/>
+    <path d="M 23.9 2.0 C 36.2 -5.6 62.7 -5.6 75.0 2.0 C 87.3 -3.4 113.8 -3.4 126.1 2.0 C 153.0 2.0 153.0 50.0 126.1 50.0 C 113.8 58.0 87.3 58.0 75.0 50.0 C 62.7 56.6 36.2 56.6 23.9 50.0 C -3.0 50.0 -3.0 2.0 23.9 2.0 Z" fill="none" stroke="#fffdf9" stroke-width="10.5" stroke-linejoin="round" opacity="0.94"/>
+    <path d="M 23.9 2.0 C 36.2 -5.6 62.7 -5.6 75.0 2.0 C 87.3 -3.4 113.8 -3.4 126.1 2.0 C 153.0 2.0 153.0 50.0 126.1 50.0 C 113.8 58.0 87.3 58.0 75.0 50.0 C 62.7 56.6 36.2 56.6 23.9 50.0 C -3.0 50.0 -3.0 2.0 23.9 2.0 Z" transform="translate(0,4.2)" fill="#2d4347" stroke="#523e31" stroke-width="4.0" stroke-linejoin="round"/>
+    <path d="M 23.9 2.0 C 36.2 -5.6 62.7 -5.6 75.0 2.0 C 87.3 -3.4 113.8 -3.4 126.1 2.0 C 153.0 2.0 153.0 50.0 126.1 50.0 C 113.8 58.0 87.3 58.0 75.0 50.0 C 62.7 56.6 36.2 56.6 23.9 50.0 C -3.0 50.0 -3.0 2.0 23.9 2.0 Z" fill="url(#cmp-photo-active_bg)" stroke="#523e31" stroke-width="4.0" stroke-linejoin="round"/>
+    <path d="M 21.8 10.4 Q 75.0 4.2 128.2 10.4" fill="none" stroke="#fffdf9" stroke-width="4.6" stroke-linecap="round" opacity="0.72"/>
+    <ellipse cx="18.7" cy="15.1" rx="4.5" ry="2.6" transform="rotate(-22 18.7 15.1)" fill="#fffdf9" opacity="0.90"/>
+    <path d="M 140.0 -3.0 Q 141.4 2.6 147.0 4.0 Q 141.4 5.4 140.0 11.0 Q 138.6 5.4 133.0 4.0 Q 138.6 2.6 140.0 -3.0 Z" fill="#fff4df" stroke="#523e31" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <g class="cloud-text">
+    <text x="89.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="30.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="43.2" fill="#523e31" fill-opacity="0.22">原图</text>
+    <text x="89.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="30.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="41.4" fill="#523e31" stroke="#523e31" stroke-width="9.0" style="paint-order:stroke fill">原图</text>
+    <text x="89.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="30.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="39.0" fill="#fffdf9" stroke="#523e31" stroke-width="5.4" style="paint-order:stroke fill">原图</text>
+  </g>
+</svg>

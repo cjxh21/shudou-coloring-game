@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="150 20 934 934" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">薯豆头像</title>
+  <desc id="icon-desc">透明底新版薯豆头像特写：圆粉耳、闭眼弯笑小门牙、头顶发芽黄土豆。</desc>
+  <g id="shudou-avatar" fill="#e6e3dd" stroke="#ad9c8d" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="ears">
+      <path d="M316 542 C245 534 195 481 189.5 411                C183 334 232 245 308 211 C390 174 487 205 531 286                L547 443 Z" />
+      <path d="M743 317 C779 260 847 232 913 248                C990 267 1041 346 1043.5 420 C1046 517 968 625 855 622                L659 517 L704 349 Z" />
+      <g fill="#f2d6d0" stroke="none">
+        <path d="M336 505 C278 497 238 455 240 394                  C243 318 307 256 384 260 C445 263 492 304 497 357                  L483 484 Z" />
+        <path d="M764 409 C773 351 823 304 885 312                  C951 319 997 372 991 438 C985 507 917 574 850 571                  Q827 473 764 409 Z" />
+      </g>
+    </g>
+    <g id="head">
+      <path d="M745 391 Q727 376 702 361                L563 331 Q515 340 465 374                C409 412 343 475 317 535                C293 592 306 652 350 696                C414 757 496 782 591 796                C676 808 753 803 803 760                C849 720 870 654 853 589" />
+      <g id="face">
+        <g fill="none" stroke="#9d8b7c" stroke-width="6.7">
+          <path d="M456 540 C473 524 507 523 521 543" />
+          <path d="M678 567 C697 555 724 562 738.5 581.5" />
+        </g>
+        <path fill="#9f8d7e" stroke="none" d="M580 569 C583 557 616 561 614 575                  C613 590 576 586 580 569 Z" />
+        <g id="teeth" stroke="#ae9c8c" stroke-width="3.8">
+          <path fill="#faf5ed" d="M570 610 C564 628 575 641 587 635                                       C597 643 611 635 612 614 Q590 619 570 610 Z" />
+          <path fill="none" d="M591 616 L587 635" />
+        </g>
+        <path fill="none" stroke="#a28f7e" stroke-width="5.2" d="M556 600.5 C568 614 609 623 629 607" />
+      </g>
+    </g>
+    <g id="potato">
+      <path fill="#fbe3bb" stroke="#ae9b8a" d="M635 245 C585 234 542 255 524 294                C510 325 524 354 555 367                C582 379 603 371 642 382                C693 395 738 373 743 331                C749 286 703 251 652 246 Z" />
+      <g fill="#dcbb91" stroke="none">
+        <ellipse cx="578.5" cy="284.5" rx="13.6" ry="7.7" transform="rotate(-17 578.5 284.5)" />
+        <ellipse cx="649" cy="337.5" rx="13.2" ry="8" transform="rotate(-10 649 337.5)" />
+        <ellipse cx="704" cy="310.5" rx="11.7" ry="7.5" transform="rotate(-12 704 310.5)" />
+      </g>
+      <path d="M631 253 Q639 260 651 256" fill="none" stroke="#b39a7c" stroke-width="4" />
+      <path id="sprout" stroke="none" fill="#c6cba4" d="M631 252 Q641 226 641 205                C605 214 564 202 556 176 C550 153 573 136 603 143                Q635 149 653 183 C678 149 722 138 737 158                C755 183 708 215 662 209 Q659 235 648 255                Q639 256 631 252 Z" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 100" width="232" height="100" role="img" aria-label="同色全涂" data-asset="tool-same-color">
+  <title>同色全涂</title>
+  <defs>
+    <linearGradient id="tool-same-color_bg" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#e4e8cb"/><stop offset="52%" stop-color="#c7cca3"/><stop offset="100%" stop-color="#9fa675"/></linearGradient>
+  </defs>
+  <g transform="translate(16,13)">
+    <path d="M 21.7 9.8 C 36.0 -2.8, 56.0 3.5, 72.0 6.3 C 92.0 -4.2, 112.0 -4.2, 130.0 6.3 C 152.0 0.7, 184.0 6.3, 194.0 23.8 C 204.0 41.3, 190.0 60.9, 158.0 64.4 C 138.0 70.0, 116.0 67.2, 100.0 63.7 C 80.0 70.7, 52.0 69.3, 36.0 62.3 C 8.0 61.6, -2.0 43.4, 6.0 26.6 C 10.0 16.8, 11.9 11.9, 21.7 9.8 Z" transform="translate(0,7.5)" fill="#523e31" fill-opacity="0.16"/>
+    <path d="M 21.7 9.8 C 36.0 -2.8, 56.0 3.5, 72.0 6.3 C 92.0 -4.2, 112.0 -4.2, 130.0 6.3 C 152.0 0.7, 184.0 6.3, 194.0 23.8 C 204.0 41.3, 190.0 60.9, 158.0 64.4 C 138.0 70.0, 116.0 67.2, 100.0 63.7 C 80.0 70.7, 52.0 69.3, 36.0 62.3 C 8.0 61.6, -2.0 43.4, 6.0 26.6 C 10.0 16.8, 11.9 11.9, 21.7 9.8 Z" transform="translate(0,4.5)" fill="#828a5c" stroke="#523e31" stroke-width="4.2" stroke-linejoin="round"/>
+    <path d="M 21.7 9.8 C 36.0 -2.8, 56.0 3.5, 72.0 6.3 C 92.0 -4.2, 112.0 -4.2, 130.0 6.3 C 152.0 0.7, 184.0 6.3, 194.0 23.8 C 204.0 41.3, 190.0 60.9, 158.0 64.4 C 138.0 70.0, 116.0 67.2, 100.0 63.7 C 80.0 70.7, 52.0 69.3, 36.0 62.3 C 8.0 61.6, -2.0 43.4, 6.0 26.6 C 10.0 16.8, 11.9 11.9, 21.7 9.8 Z" fill="url(#tool-same-color_bg)" stroke="#523e31" stroke-width="4.2" stroke-linejoin="round"/>
+    <circle cx="44.0" cy="36.4" r="18.9" fill="#fffdf9" opacity="0.16"/>
+    <circle cx="100.0" cy="34.3" r="19.6" fill="#fffdf9" opacity="0.18"/>
+    <circle cx="156.0" cy="36.4" r="18.2" fill="#fffdf9" opacity="0.15"/>
+    <path d="M 28.0 16.8 C 52.0 7.0, 84.0 9.1, 100.0 11.2 C 124.0 7.0, 154.0 9.1, 172.0 16.8" fill="none" stroke="#fffdf9" stroke-width="5.0" stroke-linecap="round" opacity="0.72"/>
+    <ellipse cx="32.0" cy="17.5" rx="5.2" ry="3.0" transform="rotate(-24 32.0 17.5)" fill="#fffdf9" opacity="0.90"/>
+
+  </g>
+  <g class="cloud-text">
+    <text x="116.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="31.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="51.2" fill="#523e31" fill-opacity="0.18">同色全涂</text>
+    <text x="116.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="31.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="48.6" fill="#fffdf9" stroke="#fffdf9" stroke-width="9.3" style="paint-order:stroke fill">同色全涂</text>
+    <text x="116.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="31.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="47.0" fill="#fffdf9" stroke="#fffdf9" stroke-width="9.3" style="paint-order:stroke fill">同色全涂</text>
+    <text x="116.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="31.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="48.2" fill="#523e31" stroke="#523e31" stroke-width="2.0" style="paint-order:stroke fill">同色全涂</text>
+    <text x="116.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="31.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="47.0" fill="#523e31" stroke="#523e31" stroke-width="1.0" style="paint-order:stroke fill">同色全涂</text>
+  </g>
+</svg>

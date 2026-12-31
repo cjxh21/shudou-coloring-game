@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#fef9f3">
+<title>薯豆的涂色游戏 · AI 数字填色</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/assets/theme.css">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<svg id="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="photo" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.7"/><path d="m4 18 4-4 3 2 5-6 5 6"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v3q0 3 3 3h10q3 0 3-3v-3"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 15V3m-5 7 5 5 5-5M4 15v3q0 3 3 3h10q3 0 3-3v-3"/></symbol>
+  <symbol id="share" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6L10 14m10 0v4a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h4"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+  <symbol id="drag" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+  <symbol id="undo-icon" viewBox="0 0 24 24"><path d="M9 6 4 11l5 5M4 11h10q7 0 6 9"/></symbol>
+  <symbol id="bulb" viewBox="0 0 24 24"><path d="M9 17c0-3-4-3.5-4-8a7 7 0 0 1 14 0c0 4.5-4 5-4 8Zm1 4h4"/></symbol>
+  <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9.2 9a3 3 0 1 1 5 2.2C13 12.3 12 12 12 14m0 2.9v.2"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="replay" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1 7"/></symbol>
+  <symbol id="bolt-icon" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="check-icon" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol>
+  <symbol id="settings-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3h.1a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8v.1a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1Z"/></symbol>
+  <symbol id="feedback-icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></symbol>
+  <symbol id="globe-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a14.5 14.5 0 0 1 0 19M12 2.5a14.5 14.5 0 0 0 0 19"/></symbol>
+  <symbol id="camera-icon" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="trash-icon" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6h14z"/></symbol>
+  <symbol id="chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+</svg>
+<header>
+  <a href="/" class="brand"><img width="42" height="42" alt="薯豆小鼠头像" src="/icon.svg"><span>薯豆的涂色游戏</span></a>
+  <nav>
+    <button id="helpBtn" type="button" data-bean="info" aria-label="玩法引导" title="怎么玩">怎么玩</button>
+    <button id="shareBtn" type="button" data-bean="share" aria-label="分享">分享</button>
+  </nav>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="pitch">
+      <div class="eyebrow">
+        <span class="badge-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        薯豆的涂色游戏 · AI 数字填色
+      </div>
+      <h1>和薯豆一起<br>把照片涂成<span>暖暖的画<svg viewBox="0 0 260 28" preserveAspectRatio="none" aria-hidden="true"><path d="M8 18 Q30 7 52 17 T96 16 T140 15 T184 15 T228 14 T252 16"/></svg></span></h1>
+      <p>传一张喜欢的照片，薯豆帮你重绘线稿、切好数字色块。<br>选好色号、找到数字，像写绘本一样一块块温柔涂满。</p>
+      <div class="upload-actions">
+        <button id="choose" type="button" data-bean="upload" aria-label="从相册上传照片">上传照片</button>
+        <button id="cameraChoose" type="button" data-bean="camera" aria-label="调用系统相机拍照上传">拍照</button>
+      </div>
+      <input type="file" accept="image/*" id="file" hidden>
+      <input type="file" accept="image/*" capture="environment" id="cameraFile" hidden>
+      <div class="small" id="fileNote">支持拍照或从相册选图（JPG、PNG、WebP）<span>，也可直接拖给薯豆</span></div>
+    </div>
+    <div class="studio">
+      <div id="heroCarousel" aria-label="精选作品轮播">
+        <div class="paper">
+          <div id="compare">
+            <img class="full" src="/samples/p06.webp" alt="崖边海鹦插画" fetchpriority="high">
+            <div id="lineArt"></div>
+            <div class="split"><span><svg><use href="#drag"/></svg></span></div>
+            <input id="wipe" type="range" min="0" max="100" value="66" aria-label="拖动对比上色和线稿">
+          </div>
+          <button id="heroPrev" class="hero-nav hero-prev" type="button" aria-label="上一个作品"><svg aria-hidden="true"><use href="#chevron-left"/></svg></button>
+          <button id="heroNext" class="hero-nav hero-next" type="button" aria-label="下一个作品"><svg aria-hidden="true"><use href="#chevron-right"/></svg></button>
+          <div class="hero-carousel-bar">
+            <div class="hero-carousel-info">
+              <strong id="heroSlideTitle">崖边海鹦</strong>
+              <span id="heroSlideMeta">全风格示例 · 左右拖动对比线稿</span>
+            </div>
+            <button id="heroPlayBtn" class="hero-play-btn" type="button" data-bean="playSame" aria-label="涂同款">涂同款</button>
+          </div>
+        </div>
+        <div id="heroDots" class="hero-dots" aria-label="作品切换圆点"></div>
+      </div>
+      <div class="snapshot"><img src="/samples/p06.jpg" alt="崖边海鹦原始照片"><span>原图素材</span></div>
+      <img class="shudou-mascot-hero" src="/assets/mascot/shudou-brush.svg" alt="薯豆吉祥物" role="button" tabindex="0" aria-label="点我和薯豆互动" draggable="false">
+    </div>
+  </section>
+  <section class="studio-stats" id="studioStats" aria-label="画室实时统计">
+    <div class="studio-stats-head">
+      <div class="studio-stats-title">
+        <span class="studio-live-dot" aria-hidden="true"></span>
+        <strong>薯豆画室实时统计</strong>
+      </div>
+      <div class="studio-stats-today" id="statToday">今日统计加载中…</div>
+    </div>
+    <div class="studio-stats-grid">
+      <div class="studio-stat-card">
+        <span class="studio-stat-label">画室访客</span>
+        <strong class="studio-stat-num" id="statVisitors">--</strong>
+        <span class="studio-stat-sub" id="statVisitsSub">累计访问 -- 次</span>
+      </div>
+      <div class="studio-stat-card">
+        <span class="studio-stat-label">游玩开局</span>
+        <strong class="studio-stat-num" id="statPlays">--</strong>
+        <span class="studio-stat-sub">试玩与同款涂色</span>
+      </div>
+      <div class="studio-stat-card">
+        <span class="studio-stat-label">完涂作品</span>
+        <strong class="studio-stat-num" id="statFinishes">--</strong>
+        <span class="studio-stat-sub">亲手涂满的画</span>
+      </div>
+      <div class="studio-stat-card">
+        <span class="studio-stat-label">传图创作</span>
+        <strong class="studio-stat-num" id="statUploads">--</strong>
+        <span class="studio-stat-sub">照片转矢量填色</span>
+      </div>
+      <div class="studio-stat-card">
+        <span class="studio-stat-label">公开画廊</span>
+        <strong class="studio-stat-num" id="statShared">--</strong>
+        <span class="studio-stat-sub">大家分享的作品</span>
+      </div>
+    </div>
+  </section>
+  <section class="my-works" id="myWorksSection" hidden>
+    <div class="sectionHead"><h2>我的画夹</h2><span>仅保存在当前设备，退出也不会丢</span></div>
+    <div id="myWorks"></div>
+  </section>
+  <section class="shared-works" id="sharedSection" hidden>
+    <div class="sectionHead"><h2>大家都在涂</h2><span>来自现场玩家的公开分享，点开就能涂同款</span></div>
+    <div id="sharedWorks"></div>
+  </section>
+  <section class="gallery">
+    <div class="sectionHead"><h2>先跟薯豆涂一张</h2><span>不用上传，点开就能按号填色</span></div>
+    <div id="samples"></div>
+  </section>
+  <footer><span>薯豆的涂色游戏 · AI 数字填色 &nbsp; © 2026</span><button id="sources" type="button">照片来源与隐私</button></footer>
+</main>
+<section id="waiting" hidden>
+  <div class="working">
+    <div class="wait-stage-frame">
+      <img id="waitMascotGif" src="/assets/mascot/stage1-ai-draw.gif" alt="薯豆正在创作" draggable="false">
+      <div class="develop">
+        <img id="workingPhoto" alt="选中的照片">
+        <div class="scanbar"></div>
+      </div>
+    </div>
+    <h2 id="stage" role="status">薯豆画线稿中…</h2>
+    <p id="detail" class="wait-detail">正在把照片变成温柔线稿</p>
+    <div class="wait-telemetry" id="waitTelemetry" hidden>
+      <div class="wait-meta">
+        <span id="waitTimer">已用时 00:00</span>
+        <span id="waitPct">0%</span>
+      </div>
+      <div class="bean-progress-zone" aria-label="进度条">
+        <div class="bean-runner-wrap" aria-hidden="true">
+          <div id="beanTrio" class="bean-trio">
+            <svg class="bean b1" viewBox="0 0 36 38" aria-hidden="true">
+              <path d="M18 8c-2-5 1-7 4-6-1 3-2 4-4 6Z" fill="#c6cba4" stroke="#8f9572" stroke-width="1.6" stroke-linejoin="round"/>
+              <ellipse cx="18" cy="23" rx="12" ry="11.5" fill="#fbe3bb" stroke="#8d7968" stroke-width="2"/>
+              <circle cx="11" cy="19" r="1.4" fill="#dcbb91"/>
+              <circle cx="25" cy="27" r="1.6" fill="#dcbb91"/>
+              <circle cx="14" cy="22.5" r="1.7" fill="#523e31"/>
+              <circle cx="22" cy="22.5" r="1.7" fill="#523e31"/>
+              <ellipse cx="10.5" cy="25.2" rx="2.2" ry="1.3" fill="#f2c9c2"/>
+              <ellipse cx="25.5" cy="25.2" rx="2.2" ry="1.3" fill="#f2c9c2"/>
+              <path d="M15.8 25.4q2.2 2.2 4.4 0" fill="none" stroke="#523e31" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <svg class="bean b2" viewBox="0 0 34 36" aria-hidden="true">
+              <path d="M7 22c0-7 5-12 10-12 5 0 10 5 10 12 0 7-4.5 10.5-10 10.5S7 29 7 22Z" fill="#c7cca3" stroke="#7d8464" stroke-width="2"/>
+              <circle cx="13.5" cy="21" r="1.6" fill="#523e31"/>
+              <circle cx="20.5" cy="21" r="1.6" fill="#523e31"/>
+              <ellipse cx="10.5" cy="23.8" rx="2" ry="1.1" fill="#e9beb8"/>
+              <ellipse cx="23.5" cy="23.8" rx="2" ry="1.1" fill="#e9beb8"/>
+              <path d="M15 24q2 1.8 4 0" fill="none" stroke="#523e31" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <svg class="bean b3" viewBox="0 0 30 32" aria-hidden="true">
+              <circle cx="15" cy="19" r="9.5" fill="#d8d6a7" stroke="#858864" stroke-width="2"/>
+              <circle cx="12" cy="18.2" r="1.4" fill="#523e31"/>
+              <circle cx="18" cy="18.2" r="1.4" fill="#523e31"/>
+              <ellipse cx="9.6" cy="20.6" rx="1.6" ry="1" fill="#ecc4bd"/>
+              <ellipse cx="20.4" cy="20.6" rx="1.6" ry="1" fill="#ecc4bd"/>
+              <path d="M13 20.6q2 2 4 0" fill="none" stroke="#523e31" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="wait-bar">
+          <div id="waitProgress"></div>
+          <div id="waitSplitMarker" class="split-marker" title="阶段分界"></div>
+        </div>
+        <div class="eta-caption">
+          <span id="etaStage1Label">画线稿</span>
+          <span id="etaStage2Label">切色块</span>
+        </div>
+      </div>
+      <div class="wait-busy" id="waitBusy"></div>
+    </div>
+    <div class="steps" aria-hidden="true"><span>收到照片</span><span>薯豆画线稿</span><span>切分色块</span></div>
+    <button id="tryAgain" type="button" data-bean="retry" aria-label="再试一次" hidden>再试一次</button>
+    <div class="wait-actions">
+      <button id="cancel" type="button" data-bean="exitClean" aria-label="退出（不留痕）">退出（不留痕）</button>
+      <button id="waitFeedbackBtn" type="button" data-bean="waitFeedback" aria-label="卡住反馈">卡住反馈</button>
+    </div>
+  </div>
+</section>
+<main id="play" hidden>
+  <div class="bar">
+    <button id="leave" type="button" data-bean="back" aria-label="返回首页">返回</button>
+    <div class="progress">
+      <div><strong id="title"></strong><span id="count" aria-live="polite"></span></div>
+      <div class="meter"><div id="filled"></div></div>
+    </div>
+    <div class="bar-actions">
+      <div id="playSocialBar" class="play-social-bar" hidden>
+        <button id="playLikeBtn" type="button" data-bean="like" aria-pressed="false" aria-label="点赞"></button><span id="playLikeCount" class="play-social-count">0</span>
+        <button id="playCommentBtn" type="button" data-bean="comment" aria-label="留言"></button><span id="playCommentCount" class="play-social-count">0</span>
+      </div>
+      <button id="playInfoBtn" type="button" data-bean="info" aria-label="玩法引导" title="玩法引导">玩法引导</button>
+      <button id="see" type="button" data-bean="compare" aria-pressed="false" aria-controls="compareDock" aria-label="对照"><svg aria-hidden="true" class="sr-only"><use href="#photo"/></svg><span class="sr-only">对照</span></button>
+    </div>
+  </div>
+  <section class="canvas">
+    <div id="board" aria-label="填色画布" tabindex="0">
+      <div class="compare-layer compare-layer-svg"><img id="compareSvg" alt="SVG 绘图结果"></div>
+      <div class="compare-layer compare-layer-redraw"><img id="compareRedraw" alt="生成模型重绘"></div>
+      <div class="compare-layer compare-layer-photo"><img id="comparePhoto" alt="原始照片"></div>
+      <div class="compare-line compare-line-1" aria-hidden="true"></div>
+      <div class="compare-line compare-line-2" aria-hidden="true"></div>
+      <div class="compare-line compare-line-3" aria-hidden="true"></div>
+      <div id="compareHandle1" class="compare-handle compare-handle-1" data-handle="1" role="slider"
+           aria-label="对比线 1：原图与 AI 重绘" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25">
+        <span class="handle-knob" title="拖动对比：原图 / AI重绘"><img class="handle-potato-img" src="/assets/buttons_v5/handle-potato-1.svg" alt="" draggable="false"><b class="handle-tag sr-only">1</b></span>
+      </div>
+      <div id="compareHandle2" class="compare-handle compare-handle-2" data-handle="2" role="slider"
+           aria-label="对比线 2：AI 重绘与 SVG 结果" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <span class="handle-knob" title="拖动对比：AI重绘 / SVG结果"><img class="handle-potato-img" src="/assets/buttons_v5/handle-potato-2.svg" alt="" draggable="false"><b class="handle-tag sr-only">2</b></span>
+      </div>
+      <div id="compareHandle3" class="compare-handle compare-handle-3" data-handle="3" role="slider"
+           aria-label="对比线 3：SVG 结果与当前绘制" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75">
+        <span class="handle-knob" title="拖动对比：SVG结果 / 当前绘制"><img class="handle-potato-img" src="/assets/buttons_v5/handle-potato-3.svg" alt="" draggable="false"><b class="handle-tag sr-only">3</b></span>
+      </div>
+    </div>
+    <button type="button" id="playSettingsBtn" class="play-settings-btn" data-bean="settings" aria-label="打开设置" title="设置">设置</button>
+    <div class="zoom zoom-edamame" role="group" aria-label="缩放画布">
+      <button id="less" type="button" aria-label="缩小"><span class="sr-only">缩小</span></button>
+      <button id="fit" type="button" aria-label="恢复大小">1×</button>
+      <button id="more" type="button" aria-label="放大"><span class="sr-only">放大</span></button>
+    </div>
+  </section>
+  <div class="controls">
+    <section id="playDock">
+      <div id="gameTools">
+        <button id="undo" type="button" data-bean="undo" aria-label="撤销上一步">撤销</button>
+        <p id="tip" role="status" aria-live="polite">选好下方色号，点击画布上同号区域填色</p>
+        <div class="toolRight">
+          <button id="bolt" type="button" data-bean="bolt" aria-pressed="false" aria-label="同色全涂" title="开启后点击色卡或同号块可一键填完该色">同色全涂</button>
+          <button id="hint" type="button" data-bean="hint" aria-label="定位色块">定位色块</button>
+        </div>
+      </div>
+      <div id="paletteWrap" role="region" aria-label="数字调色板">
+        <svg class="pea-pod-bg" viewBox="0 0 1000 116" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M22,58 C12,56 5,58 1,62 C6,65 13,67 22,68" fill="#6d9950" stroke="#796352" stroke-width="2.4" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+          <path d="M12,56 C8,46 2,38 7,29 C11,23 18,27 15,34 C12,38 8,36 9,32" fill="none" stroke="#796352" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+          <path d="M24,62 Q500,2 976,62 C986,92 934,112 500,113 C66,112 14,92 24,62 Z" fill="#6d9950" stroke="#796352" stroke-width="2.6" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+          <path d="M46,56 Q500,14 954,56" fill="none" stroke="#5b8442" stroke-width="3" opacity="0.55" vector-effect="non-scaling-stroke"/>
+          <path d="M976,62 C985,59 993,58 998,62 C993,66 985,68 976,66 Z" fill="#6d9950" stroke="#796352" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <div id="palette"></div>
+        <svg class="pea-pod-lip" viewBox="0 0 1000 38" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M22,6 Q500,22 978,6 C985,28 934,36 500,36.5 C66,36 15,28 22,6 Z" fill="#8fb96d" stroke="#796352" stroke-width="2.4" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+          <path d="M42,24 Q500,36 958,24 C950,33 900,36 500,36 C100,36 50,33 42,24 Z" fill="#78a258" opacity="0.62"/>
+          <path d="M52,25 Q500,33 948,25" fill="none" stroke="#fffdf6" stroke-width="2.2" stroke-linecap="round" opacity="0.5" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </div>
+    </section>
+    <div id="finish" hidden>
+      <div class="cheer">
+        <img src="/assets/mascot/shudou-cheer.svg" width="42" height="42" alt="" aria-hidden="true">
+        <h2>画好啦！</h2>
+      </div>
+      <button id="again" type="button" data-bean="again" aria-label="再玩吧">再玩吧</button>
+      <button id="shareWork" type="button" data-bean="shareWork" aria-label="公开分享给大家玩" hidden>公开分享</button>
+      <button id="save" type="button" data-bean="save" aria-label="保存作品">保存</button>
+    </div>
+    <section id="compareDock" aria-label="四层对照说明" hidden>
+      <div class="compare-legend" role="group" aria-label="从左到右四层画面">
+        <button id="cmpStage1" type="button" class="compare-stage-card is-s1" data-stage="1">
+          <span class="stage-num">1</span>
+          <span class="stage-text"><strong>原图</strong><small>上传的原始照片</small></span>
+        </button>
+        <span class="compare-sep" aria-hidden="true">│</span>
+        <button id="cmpStage2" type="button" class="compare-stage-card is-s2" data-stage="2">
+          <span class="stage-num">2</span>
+          <span class="stage-text"><strong>AI 重绘</strong><small>生成模型重生成</small></span>
+        </button>
+        <span class="compare-sep" aria-hidden="true">│</span>
+        <button id="cmpStage3" type="button" class="compare-stage-card is-s3" data-stage="3">
+          <span class="stage-num">3</span>
+          <span class="stage-text"><strong>SVG 结果</strong><small>矢量色块成图</small></span>
+        </button>
+        <span class="compare-sep" aria-hidden="true">│</span>
+        <button id="cmpStage4" type="button" class="compare-stage-card is-s4" data-stage="4">
+          <span class="stage-num">4</span>
+          <span class="stage-text"><strong>当前绘制</strong><small>你的实时涂色</small></span>
+        </button>
+      </div>
+      <div class="compare-foot">
+        <p id="compareHintText">拖动上(1)·中(2)·下(3)三条对比线即可自由对比四层，点上方卡片可放大查看单层</p>
+        <button id="compareResetBtn" type="button" class="compare-reset-btn" data-bean="split4" aria-label="均分四格">均分四格</button>
+      </div>
+    </section>
+  </div>
+</main>
+<div id="quickDock" aria-label="快捷设置">
+  <button type="button" id="quickSettingsBtn" class="quick-btn" data-bean="settings" aria-label="打开设置" title="设置">设置</button>
+</div>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <button id="dismiss" type="button" data-bean="close" aria-label="关闭">关闭</button>
+  <h2 id="modalTitle"></h2><div id="content"></div>
+</dialog>
+<div role="status" id="toast" hidden></div>
+<div id="drop" hidden>松开图片，交给薯豆开始创作！</div>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="150 110 960 1040" width="500" height="540">
+<g id="mini-camera-shudou" fill="#ede5db" stroke="#755b48" stroke-width="9.338"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path id="mini-camera-tail" fill="#efd4cb" stroke="#755b48"
+          d="M709 1029 C762 1042 808 1033 833 994
+             C848 970 851 932 883 917 C904 906 929 909 937 921
+             C942 929 934 935 924 931 C904 922 883 934 873 953
+             C861 975 859 1000 835 1020 C801 1051 757 1064 704 1048 Z"/>
+    <g id="mini-camera-ears">
+      <path d="M316 542 C245 534 195 481 189.5 411
+               C183 334 232 245 308 211 C390 174 487 205 531 286
+               L547 443 Z"/>
+      <path d="M743 317 C779 260 847 232 913 248
+               C990 267 1041 346 1043.5 420 C1046 517 968 625 855 622
+               L659 517 L704 349 Z"/>
+      <g fill="#ffb7a9" stroke="none">
+        <path d="M336 505 C278 497 238 455 240 394
+                 C243 318 307 256 384 260 C445 263 492 304 497 357
+                 L483 484 Z"/>
+        <path d="M764 409 C773 351 823 304 885 312
+                 C951 319 997 372 991 438 C985 507 917 574 850 571
+                 Q827 473 764 409 Z"/>
+      </g>
+    </g>
+    <g id="mini-camera-body">
+      <path d="M455 752 Q486 741 650 769
+               C702 796 752 817 761 868
+               Q773 913 729 919
+               C746 966 742 1026 714 1055
+               C724 1067 730 1085 717 1097
+               C700 1114 661 1114 638 1103
+               C623 1096 617 1083 620 1069
+               C598 1077 546 1076 523 1069
+               C527 1091 504 1108 473 1111
+               C429 1115 406 1092 429 1056
+               C383 1023 373 944 418 875
+               C418 815 430 783 455 752 Z"/>
+    <g id="mini-camera-arms">
+      <path d="M451 762 C412 781 355 833 358 900 C359 924 373 946 397 954 L466 914 L490 765"/>
+      <path d="M692 801 C761 820 798 875 784 924 Q777 950 748 960 L674 908 Z"/>
+    </g>
+      <path id="mini-camera-bib" fill="#ffac9d" stroke="#755b48"
+            d="M469 764 Q468 788 483 800
+               C460 817 461 849 482 862 Q503 876 528 864
+               C538 910 602 919 624 875
+               C651 896 702 879 689 828 Q709 820 712 794
+               L627 743 Z"/>
+      <g id="mini-camera-navel" fill="none" stroke="#755b48" stroke-width="8.526">
+        <path d="M555 987 C556.5 998 572 999 575 988"/>
+      </g>
+    </g>
+    <g id="mini-camera-head">
+      <path d="M745 391 Q727 376 702 361
+               L563 331 Q515 340 465 374
+               C409 412 343 475 317 535
+               C293 592 306 652 350 696
+               C414 757 496 782 591 796
+               C676 808 753 803 803 760
+               C849 720 870 654 853 589"/>
+      <g id="mini-camera-face">
+        <g fill="none" stroke="#755b48" stroke-width="13.601">
+          <path d="M456 540 C473 524 507 523 521 543"/>
+          <path d="M678 567 C697 555 724 562 738.5 581.5"/>
+        </g>
+        <path fill="#614538" stroke="none"
+              d="M580 569 C583 557 616 561 614 575
+                 C613 590 576 586 580 569 Z"/>
+        <g id="mini-camera-teeth" stroke="#755b48" stroke-width="7.714">
+          <path fill="#faf5ed" d="M570 610 C564 628 575 641 587 635
+                                      C597 643 611 635 612 614 Q590 619 570 610 Z"/>
+          <path fill="none" d="M591 616 L587 635"/>
+        </g>
+        <path fill="none" stroke="#755b48" stroke-width="10.556"
+              d="M556 600.5 C568 614 609 623 629 607"/>
+      </g>
+    </g>
+    <g id="mini-camera-potato">
+      <path fill="#ffda76" stroke="#755b48"
+            d="M635 245 C585 234 542 255 524 294
+               C510 325 524 354 555 367
+               C582 379 603 371 642 382
+               C693 395 738 373 743 331
+               C749 286 703 251 652 246 Z"/>
+      <g fill="#dcbb91" stroke="none">
+        <ellipse cx="578.5" cy="284.5" rx="13.6" ry="7.7" transform="rotate(-17 578.5 284.5)"/>
+        <ellipse cx="649" cy="337.5" rx="13.2" ry="8" transform="rotate(-10 649 337.5)"/>
+        <ellipse cx="704" cy="310.5" rx="11.7" ry="7.5" transform="rotate(-12 704 310.5)"/>
+      </g>
+      <path d="M631 253 Q639 260 651 256" fill="none" stroke="#755b48" stroke-width="8.12"/>
+      <path id="mini-camera-sprout" stroke="none" fill="#67af59"
+            d="M631 252 Q641 226 641 205
+               C605 214 564 202 556 176 C550 153 573 136 603 143
+               Q635 149 653 183 C678 149 722 138 737 158
+               C755 183 708 215 662 209 Q659 235 648 255
+               Q639 256 631 252 Z"/>
+    </g>
+    <g id="mini-camera-equipment" stroke="#755b48" stroke-width="12.18">
+      <rect x="447" y="829" width="59" height="28" rx="11" fill="#e87c68"/>
+      <path fill="#ffd3bd" d="M513 862 L530 828 Q534 820 546 820 H602 Q610 820 615 828 L635 861 Z"/>
+      <rect x="406" y="847" width="337" height="175" rx="35" fill="#ff9985"/>
+      <path d="M408 895 H741" stroke="#de725e" stroke-width="10.15"/>
+      <rect x="642" y="861" width="58" height="26" rx="10" fill="#fff4dc" stroke-width="8.12"/>
+      <circle cx="573" cy="935" r="81" fill="#fff2da"/>
+      <circle cx="573" cy="935" r="59" fill="#586677" stroke="#755b48"/>
+      <circle cx="573" cy="935" r="38" fill="#3c414d" stroke="none"/>
+      <circle cx="551" cy="916" r="16" fill="#fff8ec" stroke="none"/>
+      <circle cx="597" cy="952" r="8" fill="#fff8ec" stroke="none"/>
+      <circle cx="464" cy="875" r="9" stroke="none" fill="#fff3e7"/>
+    </g>
+    <g id="mini-camera-paws">
+      <path d="M358 899 C361 951 407 973 446 951 C468 939 473 909 460 894 C441 872 403 876 384 890"/>
+      <path d="M784 924 C777 958 744 972 712 961
+               C686 952 675 930 686 906 Q698 878 738 887 Q760 891 772 898"/>
+    </g>
+    <g id="mini-camera-flash" transform="translate(32 9)">
+      <path fill="#ffd359" stroke="#755b48" stroke-width="10.15"
+            d="M881 676 Q889 744 949 752 Q889 764 882 824 Q868 761 812 752 Q872 743 881 676 Z"/>
+      <path fill="#fbaa66" stroke="none" d="M984 645 Q987 680 1016 683 Q987 688 984 721 Q978 688 950 683 Q977 680 984 645 Z"/>
+      <path fill="none" stroke="#eaa04e" stroke-width="22.33" d="M783 808 L811 785 M804 837 L845 834"/>
+    </g>
+  </g>
+</svg>

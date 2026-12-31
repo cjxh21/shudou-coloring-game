@@ -1,0 +1,16 @@
+/* Shudou Coloring Game - centralized warm cream picture-book theme tokens.
+ * Edit this single file to adjust colors and typography, then refresh. */
+:root {
+  --paper: #fef9f3;
+  --card: #fffcf7;
+  --ink: #523e31;
+  --muted: #826e5e;
+  --line: #e4d7c7;
+  --accent: #d97f6c;
+  --accent-deep: #b8614f;
+  --potato: #fbe3bb;
+  --bib: #f2d8d1;
+  --edamame: #c7cca3;
+  --pea: #d8d6a7;
+  --font-cloud: "Yuanti SC","YouYuan","幼圆","Hiragino Maru Gothic ProN","PingFang SC","Microsoft YaHei UI",system-ui,sans-serif;
+}

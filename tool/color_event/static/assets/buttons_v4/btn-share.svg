@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 206 96" width="206" height="96" role="img" aria-label="分享" data-asset="btn-share">
+  <title>分享</title>
+  <defs>
+    <linearGradient id="btn-share_bg" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fbeee9"/><stop offset="52%" stop-color="#f2d8d1"/><stop offset="100%" stop-color="#deb5aa"/></linearGradient>
+  </defs>
+  <g transform="translate(14,14)">
+    <path d="M 28.5 2.0 C 43.0 -5.6 74.5 -5.6 89.0 2.0 C 103.5 -3.4 135.0 -3.4 149.5 2.0 C 181.0 2.0 181.0 60.0 149.5 60.0 C 135.0 68.0 103.5 68.0 89.0 60.0 C 74.5 66.6 43.0 66.6 28.5 60.0 C -3.0 60.0 -3.0 2.0 28.5 2.0 Z" transform="translate(0,7.2)" fill="#523e31" fill-opacity="0.16"/>
+    <path d="M 28.5 2.0 C 43.0 -5.6 74.5 -5.6 89.0 2.0 C 103.5 -3.4 135.0 -3.4 149.5 2.0 C 181.0 2.0 181.0 60.0 149.5 60.0 C 135.0 68.0 103.5 68.0 89.0 60.0 C 74.5 66.6 43.0 66.6 28.5 60.0 C -3.0 60.0 -3.0 2.0 28.5 2.0 Z" transform="translate(0,4.2)" fill="#c78578" stroke="#523e31" stroke-width="4.0" stroke-linejoin="round"/>
+    <path d="M 28.5 2.0 C 43.0 -5.6 74.5 -5.6 89.0 2.0 C 103.5 -3.4 135.0 -3.4 149.5 2.0 C 181.0 2.0 181.0 60.0 149.5 60.0 C 135.0 68.0 103.5 68.0 89.0 60.0 C 74.5 66.6 43.0 66.6 28.5 60.0 C -3.0 60.0 -3.0 2.0 28.5 2.0 Z" fill="url(#btn-share_bg)" stroke="#523e31" stroke-width="4.0" stroke-linejoin="round"/>
+    <path d="M 26.0 12.4 Q 89.0 5.0 152.0 12.4" fill="none" stroke="#fffdf9" stroke-width="4.6" stroke-linecap="round" opacity="0.72"/>
+    <ellipse cx="22.3" cy="18.0" rx="4.5" ry="2.6" transform="rotate(-22 22.3 18.0)" fill="#fffdf9" opacity="0.90"/>
+    <path d="M 168.0 -3.0 Q 169.4 2.6 175.0 4.0 Q 169.4 5.4 168.0 11.0 Q 166.6 5.4 161.0 4.0 Q 166.6 2.6 168.0 -3.0 Z" fill="#fff4df" stroke="#523e31" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <g class="cloud-text">
+    <text x="103.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="32.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="48.2" fill="#523e31" fill-opacity="0.18">分享</text>
+    <text x="103.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="32.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="45.6" fill="#fffdf9" stroke="#fffdf9" stroke-width="9.6" style="paint-order:stroke fill">分享</text>
+    <text x="103.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="32.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="44.0" fill="#fffdf9" stroke="#fffdf9" stroke-width="9.6" style="paint-order:stroke fill">分享</text>
+    <text x="103.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="32.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="45.2" fill="#523e31" stroke="#523e31" stroke-width="2.0" style="paint-order:stroke fill">分享</text>
+    <text x="103.0" text-anchor="middle" dominant-baseline="central" font-family="'Yuanti SC','Hiragino Maru Gothic ProN','YouYuan','幼圆','Rounded Mplus 1c','PingFang SC','Microsoft YaHei UI','Microsoft YaHei',sans-serif" font-size="32.0" font-weight="900" letter-spacing="1.2" stroke-linecap="round" stroke-linejoin="round" y="44.0" fill="#523e31" stroke="#523e31" stroke-width="1.0" style="paint-order:stroke fill">分享</text>
+  </g>
+</svg>
